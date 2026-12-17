@@ -29,7 +29,7 @@ int main()
     SetConsoleCP(1251);        // отвечает за ввод
     SetConsoleOutputCP(1251);  // отвечает за вывод
 
-    std::cout << "=== Часть 1: указатели ===\n";
+    std::cout << "Часть 1: указатели\n";
 
     int a = 25;
 
